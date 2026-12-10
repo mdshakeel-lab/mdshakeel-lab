@@ -31,9 +31,9 @@ Computer Science graduate (B.E., VTU) and former Full Stack Java Developer inter
 
 | Area | Skills |
 |------|--------|
-| **Backend** | Java 17, Spring Boot, Spring MVC, REST APIs, Maven |
-| **Frontend** | HTML5, CSS3, JavaScript (ES6+) |
-| **Database** | SQL, MySQL |
+| **Backend** | Java 17, Spring Boot, Spring MVC, Spring Data JPA, REST APIs, Maven |
+| **Frontend** | HTML5, CSS3, JavaScript (ES6+), Thymeleaf |
+| **Database** | SQL, MySQL, H2 |
 | **Cloud & Tools** | AWS fundamentals, Git, GitHub |
 | **Also** | Python |
 
@@ -45,6 +45,11 @@ Computer Science graduate (B.E., VTU) and former Full Stack Java Developer inter
 Full-stack e-commerce platform with product browsing, cart and order flow.
 
 `Java 17` `Spring Boot 3.2` `Spring MVC` `REST APIs` `Maven` `JavaScript` `HTML/CSS`
+
+### 📡 [UPI Offline Mesh](https://github.com/mdshakeel-lab/upi_without_internet)
+Spring Boot backend that simulates offline UPI payments routed through a mesh network. Packets are encrypted with hybrid RSA + AES-GCM, duplicates are dropped with an atomic idempotency check, and old or tampered packets are rejected before settlement. Based on an open-source demo ([original repo](https://github.com/perryvegehan/UPI_Without_Internet)); I set it up, ran it, and tested the concurrency and tamper cases.
+
+`Java 17` `Spring Boot 3.3` `Spring Data JPA` `H2` `Thymeleaf` `JUnit` `Maven`
 
 ---
 
